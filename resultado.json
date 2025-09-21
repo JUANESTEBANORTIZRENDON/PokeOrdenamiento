@@ -1,0 +1,893 @@
+[
+  {
+    "id": 76,
+    "name": "golem",
+    "height": 14,
+    "weight": 3000,
+    "base_experience": 223,
+    "order": 119,
+    "type_primary": "rock"
+  },
+  {
+    "id": 95,
+    "name": "onix",
+    "height": 88,
+    "weight": 2100,
+    "base_experience": 77,
+    "order": 151,
+    "type_primary": "rock"
+  },
+  {
+    "id": 59,
+    "name": "arcanine",
+    "height": 19,
+    "weight": 1550,
+    "base_experience": 194,
+    "order": 98,
+    "type_primary": "fire"
+  },
+  {
+    "id": 91,
+    "name": "cloyster",
+    "height": 15,
+    "weight": 1325,
+    "base_experience": 184,
+    "order": 146,
+    "type_primary": "water"
+  },
+  {
+    "id": 68,
+    "name": "machamp",
+    "height": 16,
+    "weight": 1300,
+    "base_experience": 227,
+    "order": 109,
+    "type_primary": "fighting"
+  },
+  {
+    "id": 87,
+    "name": "dewgong",
+    "height": 17,
+    "weight": 1200,
+    "base_experience": 166,
+    "order": 140,
+    "type_primary": "water"
+  },
+  {
+    "id": 75,
+    "name": "graveler",
+    "height": 10,
+    "weight": 1050,
+    "base_experience": 137,
+    "order": 117,
+    "type_primary": "rock"
+  },
+  {
+    "id": 3,
+    "name": "venusaur",
+    "height": 20,
+    "weight": 1000,
+    "base_experience": 236,
+    "order": 3,
+    "type_primary": "grass"
+  },
+  {
+    "id": 78,
+    "name": "rapidash",
+    "height": 17,
+    "weight": 950,
+    "base_experience": 175,
+    "order": 123,
+    "type_primary": "fire"
+  },
+  {
+    "id": 6,
+    "name": "charizard",
+    "height": 17,
+    "weight": 905,
+    "base_experience": 240,
+    "order": 7,
+    "type_primary": "fire"
+  },
+  {
+    "id": 86,
+    "name": "seel",
+    "height": 11,
+    "weight": 900,
+    "base_experience": 65,
+    "order": 139,
+    "type_primary": "water"
+  },
+  {
+    "id": 9,
+    "name": "blastoise",
+    "height": 16,
+    "weight": 855,
+    "base_experience": 239,
+    "order": 12,
+    "type_primary": "water"
+  },
+  {
+    "id": 85,
+    "name": "dodrio",
+    "height": 18,
+    "weight": 852,
+    "base_experience": 165,
+    "order": 138,
+    "type_primary": "normal"
+  },
+  {
+    "id": 80,
+    "name": "slowbro",
+    "height": 16,
+    "weight": 785,
+    "base_experience": 172,
+    "order": 127,
+    "type_primary": "water"
+  },
+  {
+    "id": 55,
+    "name": "golduck",
+    "height": 17,
+    "weight": 766,
+    "base_experience": 175,
+    "order": 94,
+    "type_primary": "water"
+  },
+  {
+    "id": 97,
+    "name": "hypno",
+    "height": 16,
+    "weight": 756,
+    "base_experience": 169,
+    "order": 155,
+    "type_primary": "psychic"
+  },
+  {
+    "id": 67,
+    "name": "machoke",
+    "height": 15,
+    "weight": 705,
+    "base_experience": 142,
+    "order": 108,
+    "type_primary": "fighting"
+  },
+  {
+    "id": 24,
+    "name": "arbok",
+    "height": 35,
+    "weight": 650,
+    "base_experience": 157,
+    "order": 33,
+    "type_primary": "poison"
+  },
+  {
+    "id": 34,
+    "name": "nidoking",
+    "height": 14,
+    "weight": 620,
+    "base_experience": 227,
+    "order": 62,
+    "type_primary": "poison"
+  },
+  {
+    "id": 82,
+    "name": "magneton",
+    "height": 10,
+    "weight": 600,
+    "base_experience": 163,
+    "order": 133,
+    "type_primary": "electric"
+  },
+  {
+    "id": 31,
+    "name": "nidoqueen",
+    "height": 13,
+    "weight": 600,
+    "base_experience": 227,
+    "order": 59,
+    "type_primary": "poison"
+  },
+  {
+    "id": 99,
+    "name": "kingler",
+    "height": 13,
+    "weight": 600,
+    "base_experience": 166,
+    "order": 157,
+    "type_primary": "water"
+  },
+  {
+    "id": 64,
+    "name": "kadabra",
+    "height": 13,
+    "weight": 565,
+    "base_experience": 140,
+    "order": 104,
+    "type_primary": "psychic"
+  },
+  {
+    "id": 42,
+    "name": "golbat",
+    "height": 16,
+    "weight": 550,
+    "base_experience": 159,
+    "order": 74,
+    "type_primary": "poison"
+  },
+  {
+    "id": 73,
+    "name": "tentacruel",
+    "height": 16,
+    "weight": 550,
+    "base_experience": 180,
+    "order": 114,
+    "type_primary": "water"
+  },
+  {
+    "id": 62,
+    "name": "poliwrath",
+    "height": 13,
+    "weight": 540,
+    "base_experience": 230,
+    "order": 101,
+    "type_primary": "water"
+  },
+  {
+    "id": 65,
+    "name": "alakazam",
+    "height": 15,
+    "weight": 480,
+    "base_experience": 225,
+    "order": 105,
+    "type_primary": "psychic"
+  },
+  {
+    "id": 72,
+    "name": "tentacool",
+    "height": 9,
+    "weight": 455,
+    "base_experience": 67,
+    "order": 113,
+    "type_primary": "water"
+  },
+  {
+    "id": 94,
+    "name": "gengar",
+    "height": 15,
+    "weight": 405,
+    "base_experience": 225,
+    "order": 149,
+    "type_primary": "ghost"
+  },
+  {
+    "id": 36,
+    "name": "clefable",
+    "height": 13,
+    "weight": 400,
+    "base_experience": 217,
+    "order": 65,
+    "type_primary": "fairy"
+  },
+  {
+    "id": 18,
+    "name": "pidgeot",
+    "height": 15,
+    "weight": 395,
+    "base_experience": 216,
+    "order": 23,
+    "type_primary": "normal"
+  },
+  {
+    "id": 84,
+    "name": "doduo",
+    "height": 14,
+    "weight": 392,
+    "base_experience": 62,
+    "order": 137,
+    "type_primary": "normal"
+  },
+  {
+    "id": 22,
+    "name": "fearow",
+    "height": 12,
+    "weight": 380,
+    "base_experience": 155,
+    "order": 31,
+    "type_primary": "normal"
+  },
+  {
+    "id": 79,
+    "name": "slowpoke",
+    "height": 12,
+    "weight": 360,
+    "base_experience": 63,
+    "order": 125,
+    "type_primary": "water"
+  },
+  {
+    "id": 51,
+    "name": "dugtrio",
+    "height": 7,
+    "weight": 333,
+    "base_experience": 149,
+    "order": 86,
+    "type_primary": "ground"
+  },
+  {
+    "id": 96,
+    "name": "drowzee",
+    "height": 10,
+    "weight": 324,
+    "base_experience": 66,
+    "order": 154,
+    "type_primary": "psychic"
+  },
+  {
+    "id": 53,
+    "name": "persian",
+    "height": 10,
+    "weight": 320,
+    "base_experience": 154,
+    "order": 91,
+    "type_primary": "normal"
+  },
+  {
+    "id": 12,
+    "name": "butterfree",
+    "height": 11,
+    "weight": 320,
+    "base_experience": 178,
+    "order": 16,
+    "type_primary": "bug"
+  },
+  {
+    "id": 57,
+    "name": "primeape",
+    "height": 10,
+    "weight": 320,
+    "base_experience": 159,
+    "order": 96,
+    "type_primary": "fighting"
+  },
+  {
+    "id": 77,
+    "name": "ponyta",
+    "height": 10,
+    "weight": 300,
+    "base_experience": 82,
+    "order": 121,
+    "type_primary": "fire"
+  },
+  {
+    "id": 17,
+    "name": "pidgeotto",
+    "height": 11,
+    "weight": 300,
+    "base_experience": 122,
+    "order": 22,
+    "type_primary": "normal"
+  },
+  {
+    "id": 26,
+    "name": "raichu",
+    "height": 8,
+    "weight": 300,
+    "base_experience": 218,
+    "order": 51,
+    "type_primary": "electric"
+  },
+  {
+    "id": 88,
+    "name": "grimer",
+    "height": 9,
+    "weight": 300,
+    "base_experience": 65,
+    "order": 141,
+    "type_primary": "poison"
+  },
+  {
+    "id": 89,
+    "name": "muk",
+    "height": 12,
+    "weight": 300,
+    "base_experience": 175,
+    "order": 143,
+    "type_primary": "poison"
+  },
+  {
+    "id": 48,
+    "name": "venonat",
+    "height": 10,
+    "weight": 300,
+    "base_experience": 61,
+    "order": 82,
+    "type_primary": "bug"
+  },
+  {
+    "id": 28,
+    "name": "sandslash",
+    "height": 10,
+    "weight": 295,
+    "base_experience": 158,
+    "order": 55,
+    "type_primary": "ground"
+  },
+  {
+    "id": 15,
+    "name": "beedrill",
+    "height": 10,
+    "weight": 295,
+    "base_experience": 178,
+    "order": 19,
+    "type_primary": "bug"
+  },
+  {
+    "id": 47,
+    "name": "parasect",
+    "height": 10,
+    "weight": 295,
+    "base_experience": 142,
+    "order": 81,
+    "type_primary": "bug"
+  },
+  {
+    "id": 56,
+    "name": "mankey",
+    "height": 5,
+    "weight": 280,
+    "base_experience": 61,
+    "order": 95,
+    "type_primary": "fighting"
+  },
+  {
+    "id": 8,
+    "name": "wartortle",
+    "height": 10,
+    "weight": 225,
+    "base_experience": 142,
+    "order": 11,
+    "type_primary": "water"
+  },
+  {
+    "id": 30,
+    "name": "nidorina",
+    "height": 8,
+    "weight": 200,
+    "base_experience": 128,
+    "order": 58,
+    "type_primary": "poison"
+  },
+  {
+    "id": 74,
+    "name": "geodude",
+    "height": 4,
+    "weight": 200,
+    "base_experience": 60,
+    "order": 115,
+    "type_primary": "rock"
+  },
+  {
+    "id": 61,
+    "name": "poliwhirl",
+    "height": 10,
+    "weight": 200,
+    "base_experience": 135,
+    "order": 100,
+    "type_primary": "water"
+  },
+  {
+    "id": 38,
+    "name": "ninetales",
+    "height": 11,
+    "weight": 199,
+    "base_experience": 177,
+    "order": 68,
+    "type_primary": "fire"
+  },
+  {
+    "id": 54,
+    "name": "psyduck",
+    "height": 8,
+    "weight": 196,
+    "base_experience": 64,
+    "order": 93,
+    "type_primary": "water"
+  },
+  {
+    "id": 63,
+    "name": "abra",
+    "height": 9,
+    "weight": 195,
+    "base_experience": 62,
+    "order": 103,
+    "type_primary": "psychic"
+  },
+  {
+    "id": 33,
+    "name": "nidorino",
+    "height": 9,
+    "weight": 195,
+    "base_experience": 128,
+    "order": 61,
+    "type_primary": "poison"
+  },
+  {
+    "id": 66,
+    "name": "machop",
+    "height": 8,
+    "weight": 195,
+    "base_experience": 61,
+    "order": 107,
+    "type_primary": "fighting"
+  },
+  {
+    "id": 5,
+    "name": "charmeleon",
+    "height": 11,
+    "weight": 190,
+    "base_experience": 142,
+    "order": 6,
+    "type_primary": "fire"
+  },
+  {
+    "id": 58,
+    "name": "growlithe",
+    "height": 7,
+    "weight": 190,
+    "base_experience": 70,
+    "order": 97,
+    "type_primary": "fire"
+  },
+  {
+    "id": 45,
+    "name": "vileplume",
+    "height": 12,
+    "weight": 186,
+    "base_experience": 221,
+    "order": 78,
+    "type_primary": "grass"
+  },
+  {
+    "id": 20,
+    "name": "raticate",
+    "height": 7,
+    "weight": 185,
+    "base_experience": 145,
+    "order": 27,
+    "type_primary": "normal"
+  },
+  {
+    "id": 71,
+    "name": "victreebel",
+    "height": 17,
+    "weight": 155,
+    "base_experience": 221,
+    "order": 112,
+    "type_primary": "grass"
+  },
+  {
+    "id": 2,
+    "name": "ivysaur",
+    "height": 10,
+    "weight": 130,
+    "base_experience": 142,
+    "order": 2,
+    "type_primary": "grass"
+  },
+  {
+    "id": 49,
+    "name": "venomoth",
+    "height": 15,
+    "weight": 125,
+    "base_experience": 158,
+    "order": 83,
+    "type_primary": "bug"
+  },
+  {
+    "id": 60,
+    "name": "poliwag",
+    "height": 6,
+    "weight": 124,
+    "base_experience": 60,
+    "order": 99,
+    "type_primary": "water"
+  },
+  {
+    "id": 27,
+    "name": "sandshrew",
+    "height": 6,
+    "weight": 120,
+    "base_experience": 60,
+    "order": 53,
+    "type_primary": "ground"
+  },
+  {
+    "id": 40,
+    "name": "wigglytuff",
+    "height": 10,
+    "weight": 120,
+    "base_experience": 196,
+    "order": 72,
+    "type_primary": "normal"
+  },
+  {
+    "id": 100,
+    "name": "voltorb",
+    "height": 5,
+    "weight": 104,
+    "base_experience": 66,
+    "order": 158,
+    "type_primary": "electric"
+  },
+  {
+    "id": 14,
+    "name": "kakuna",
+    "height": 6,
+    "weight": 100,
+    "base_experience": 72,
+    "order": 18,
+    "type_primary": "bug"
+  },
+  {
+    "id": 11,
+    "name": "metapod",
+    "height": 7,
+    "weight": 99,
+    "base_experience": 72,
+    "order": 15,
+    "type_primary": "bug"
+  },
+  {
+    "id": 37,
+    "name": "vulpix",
+    "height": 6,
+    "weight": 99,
+    "base_experience": 60,
+    "order": 66,
+    "type_primary": "fire"
+  },
+  {
+    "id": 32,
+    "name": "nidoran-m",
+    "height": 5,
+    "weight": 90,
+    "base_experience": 55,
+    "order": 60,
+    "type_primary": "poison"
+  },
+  {
+    "id": 7,
+    "name": "squirtle",
+    "height": 5,
+    "weight": 90,
+    "base_experience": 63,
+    "order": 10,
+    "type_primary": "water"
+  },
+  {
+    "id": 44,
+    "name": "gloom",
+    "height": 8,
+    "weight": 86,
+    "base_experience": 138,
+    "order": 77,
+    "type_primary": "grass"
+  },
+  {
+    "id": 4,
+    "name": "charmander",
+    "height": 6,
+    "weight": 85,
+    "base_experience": 62,
+    "order": 5,
+    "type_primary": "fire"
+  },
+  {
+    "id": 35,
+    "name": "clefairy",
+    "height": 6,
+    "weight": 75,
+    "base_experience": 113,
+    "order": 64,
+    "type_primary": "fairy"
+  },
+  {
+    "id": 41,
+    "name": "zubat",
+    "height": 8,
+    "weight": 75,
+    "base_experience": 49,
+    "order": 73,
+    "type_primary": "poison"
+  },
+  {
+    "id": 29,
+    "name": "nidoran-f",
+    "height": 4,
+    "weight": 70,
+    "base_experience": 55,
+    "order": 57,
+    "type_primary": "poison"
+  },
+  {
+    "id": 1,
+    "name": "bulbasaur",
+    "height": 7,
+    "weight": 69,
+    "base_experience": 64,
+    "order": 1,
+    "type_primary": "grass"
+  },
+  {
+    "id": 23,
+    "name": "ekans",
+    "height": 20,
+    "weight": 69,
+    "base_experience": 58,
+    "order": 32,
+    "type_primary": "poison"
+  },
+  {
+    "id": 98,
+    "name": "krabby",
+    "height": 4,
+    "weight": 65,
+    "base_experience": 65,
+    "order": 156,
+    "type_primary": "water"
+  },
+  {
+    "id": 70,
+    "name": "weepinbell",
+    "height": 10,
+    "weight": 64,
+    "base_experience": 137,
+    "order": 111,
+    "type_primary": "grass"
+  },
+  {
+    "id": 81,
+    "name": "magnemite",
+    "height": 3,
+    "weight": 60,
+    "base_experience": 65,
+    "order": 132,
+    "type_primary": "electric"
+  },
+  {
+    "id": 25,
+    "name": "pikachu",
+    "height": 4,
+    "weight": 60,
+    "base_experience": 112,
+    "order": 35,
+    "type_primary": "electric"
+  },
+  {
+    "id": 39,
+    "name": "jigglypuff",
+    "height": 5,
+    "weight": 55,
+    "base_experience": 95,
+    "order": 71,
+    "type_primary": "normal"
+  },
+  {
+    "id": 43,
+    "name": "oddish",
+    "height": 5,
+    "weight": 54,
+    "base_experience": 64,
+    "order": 76,
+    "type_primary": "grass"
+  },
+  {
+    "id": 46,
+    "name": "paras",
+    "height": 3,
+    "weight": 54,
+    "base_experience": 57,
+    "order": 80,
+    "type_primary": "bug"
+  },
+  {
+    "id": 52,
+    "name": "meowth",
+    "height": 4,
+    "weight": 42,
+    "base_experience": 58,
+    "order": 88,
+    "type_primary": "normal"
+  },
+  {
+    "id": 90,
+    "name": "shellder",
+    "height": 3,
+    "weight": 40,
+    "base_experience": 61,
+    "order": 145,
+    "type_primary": "water"
+  },
+  {
+    "id": 69,
+    "name": "bellsprout",
+    "height": 7,
+    "weight": 40,
+    "base_experience": 60,
+    "order": 110,
+    "type_primary": "grass"
+  },
+  {
+    "id": 19,
+    "name": "rattata",
+    "height": 3,
+    "weight": 35,
+    "base_experience": 51,
+    "order": 25,
+    "type_primary": "normal"
+  },
+  {
+    "id": 13,
+    "name": "weedle",
+    "height": 3,
+    "weight": 32,
+    "base_experience": 39,
+    "order": 17,
+    "type_primary": "bug"
+  },
+  {
+    "id": 10,
+    "name": "caterpie",
+    "height": 3,
+    "weight": 29,
+    "base_experience": 39,
+    "order": 14,
+    "type_primary": "bug"
+  },
+  {
+    "id": 21,
+    "name": "spearow",
+    "height": 3,
+    "weight": 20,
+    "base_experience": 52,
+    "order": 30,
+    "type_primary": "normal"
+  },
+  {
+    "id": 16,
+    "name": "pidgey",
+    "height": 3,
+    "weight": 18,
+    "base_experience": 50,
+    "order": 21,
+    "type_primary": "normal"
+  },
+  {
+    "id": 50,
+    "name": "diglett",
+    "height": 2,
+    "weight": 8,
+    "base_experience": 53,
+    "order": 84,
+    "type_primary": "ground"
+  },
+  {
+    "id": 93,
+    "name": "haunter",
+    "height": 16,
+    "weight": 1,
+    "base_experience": 142,
+    "order": 148,
+    "type_primary": "ghost"
+  },
+  {
+    "id": 92,
+    "name": "gastly",
+    "height": 13,
+    "weight": 1,
+    "base_experience": 62,
+    "order": 147,
+    "type_primary": "ghost"
+  }
+]
